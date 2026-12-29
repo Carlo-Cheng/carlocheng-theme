@@ -6,6 +6,12 @@ The look of [carlocheng.com](https://carlocheng.com/) (cream paper, forest green
 | --- | --- | --- |
 | Obsidian | `dist/obsidian/Carlo-Cheng Lab/` | Ready |
 
+## Screenshots
+
+| Light | Dark |
+| --- | --- |
+| ![Obsidian with the theme in light mode](docs/screenshots/obsidian-light.png) | ![Obsidian with the theme in dark mode](docs/screenshots/obsidian-dark.png) |
+
 ## Layout
 
 ```

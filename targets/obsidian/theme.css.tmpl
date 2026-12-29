@@ -28,6 +28,9 @@ body {
   --h4-weight: 700;
   --inline-title-weight: 700;
 
+  /* Notes fill the pane, even with "Readable line length" turned on. */
+  --file-line-width: 100%;
+
   /* Shape */
   --radius-s: 6px;
   --radius-m: 10px;
@@ -337,7 +340,8 @@ body {
 .markdown-rendered td {
   border-width: 0 1px 1px 0;
 }
-.markdown-rendered thead tr > th,
+/* :nth-child(n) outranks Obsidian's alternate-column header color */
+.markdown-rendered thead tr > th:nth-child(n),
 .markdown-source-view.mod-cm6 .cm-table-widget thead th {
   background-color: var(--table-header-background);
 }
