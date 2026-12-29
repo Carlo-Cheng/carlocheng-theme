@@ -1,0 +1,374 @@
+/*
+ * Carlo-Cheng Lab — an Obsidian theme after https://carlocheng.com/
+ * Cream paper, forest green, sage and olive. Serif headings, rounded cards,
+ * soft shadows, no pure black or white.
+ */
+
+body {
+  /* Type. Your own font choices in Settings still take priority. */
+  --font-text-theme: Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-interface-theme: Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-monospace-theme: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --ccl-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --line-height-normal: 1.7;
+
+  --h1-font: var(--ccl-serif);
+  --h2-font: var(--ccl-serif);
+  --h3-font: var(--ccl-serif);
+  --h4-font: var(--ccl-serif);
+  --h5-font: var(--ccl-serif);
+  --h6-font: var(--ccl-serif);
+  --inline-title-font: var(--ccl-serif);
+  --h1-size: 2em;
+  --h2-size: 1.5em;
+  --h3-size: 1.25em;
+  --h1-weight: 700;
+  --h2-weight: 700;
+  --h3-weight: 700;
+  --h4-weight: 700;
+  --inline-title-weight: 700;
+
+  /* Shape */
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 16px;
+  --radius-xl: 22px;
+  --button-radius: 99px;
+  --tab-radius: 10px;
+  --code-radius: 16px;
+  --table-radius: 12px;
+  --tag-radius: 99px;
+  --callout-radius: 16px;
+}
+
+/* ---------- Palette ---------- */
+
+.theme-light {
+  /* Obsidian's base accent, derived from the palette's link color. */
+  --accent-h: 140;
+  --accent-s: 33%;
+  --accent-l: 35%;
+
+  --ccl-paper: #f4f2ea;
+  --ccl-paper-dark: #e9e6d8;
+  --ccl-card: #faf8f1;
+  --ccl-ink: #26332b;
+  --ccl-ink-soft: #5c695f;
+  --ccl-ink-faint: #8b968c;
+  --ccl-link: #3b764f;
+  --ccl-accent: #2f6a45;
+  --ccl-green: #4a8a5c;
+  --ccl-sage: #86a086;
+  --ccl-olive: #aab26e;
+  --ccl-olive-soft: #e3e6c2;
+  --ccl-rule: #d6d9c6;
+  --ccl-shadow: 0 10px 30px rgba(60, 80, 60, 0.12);
+  --ccl-mark-bg: #3f7d54;
+  --ccl-mark-text: #faf8f1;
+  --ccl-th-bg: #86a086;
+  --ccl-th-text: #1d2a22;
+
+  --color-base-00: #f4f2ea;
+  --color-base-05: #f1efe5;
+  --color-base-10: #edeade;
+  --color-base-20: #e9e6d8;
+  --color-base-25: #e2e0d0;
+  --color-base-30: #d6d9c6;
+  --color-base-35: #c6cbb5;
+  --color-base-40: #aab39e;
+  --color-base-50: #8b968c;
+  --color-base-60: #5c695f;
+  --color-base-70: #47554b;
+  --color-base-100: #26332b;
+
+  --color-red-rgb: 164, 68, 56;
+  --color-orange-rgb: 165, 98, 36;
+  --color-yellow-rgb: 133, 112, 26;
+  --color-green-rgb: 63, 125, 84;
+  --color-cyan-rgb: 42, 118, 112;
+  --color-blue-rgb: 58, 101, 135;
+  --color-purple-rgb: 112, 87, 135;
+  --color-pink-rgb: 156, 76, 108;
+}
+
+.theme-dark {
+  /* Obsidian's base accent, derived from the palette's link color. */
+  --accent-h: 134;
+  --accent-s: 33%;
+  --accent-l: 67%;
+
+  --ccl-paper: #19211c;
+  --ccl-paper-dark: #141b17;
+  --ccl-card: #212b24;
+  --ccl-ink: #e4e5d6;
+  --ccl-ink-soft: #a3af9f;
+  --ccl-ink-faint: #748074;
+  --ccl-link: #8fc79c;
+  --ccl-accent: #aedbb6;
+  --ccl-green: #6fae7f;
+  --ccl-sage: #86a086;
+  --ccl-olive: #aab26e;
+  --ccl-olive-soft: #343e28;
+  --ccl-rule: #343f36;
+  --ccl-shadow: 0 10px 30px rgba(6, 12, 8, 0.4);
+  --ccl-mark-bg: #8fc79c;
+  --ccl-mark-text: #14201a;
+  --ccl-th-bg: #3d5443;
+  --ccl-th-text: #eef0e2;
+
+  --color-base-00: #19211c;
+  --color-base-05: #1c251f;
+  --color-base-10: #212b24;
+  --color-base-20: #141b17;
+  --color-base-25: #29342c;
+  --color-base-30: #343f36;
+  --color-base-35: #414e43;
+  --color-base-40: #566457;
+  --color-base-50: #748074;
+  --color-base-60: #a3af9f;
+  --color-base-70: #bcc5b5;
+  --color-base-100: #e4e5d6;
+
+  --color-red-rgb: 226, 138, 122;
+  --color-orange-rgb: 222, 165, 104;
+  --color-yellow-rgb: 212, 194, 110;
+  --color-green-rgb: 143, 199, 156;
+  --color-cyan-rgb: 124, 196, 186;
+  --color-blue-rgb: 140, 182, 212;
+  --color-purple-rgb: 184, 164, 208;
+  --color-pink-rgb: 216, 150, 176;
+}
+
+/* ---------- Semantic mapping (both modes) ---------- */
+
+.theme-light,
+.theme-dark {
+  --color-red: rgb(var(--color-red-rgb));
+  --color-orange: rgb(var(--color-orange-rgb));
+  --color-yellow: rgb(var(--color-yellow-rgb));
+  --color-green: rgb(var(--color-green-rgb));
+  --color-cyan: rgb(var(--color-cyan-rgb));
+  --color-blue: rgb(var(--color-blue-rgb));
+  --color-purple: rgb(var(--color-purple-rgb));
+  --color-pink: rgb(var(--color-pink-rgb));
+
+  --background-primary: var(--ccl-paper);
+  --background-primary-alt: var(--ccl-card);
+  --background-secondary: var(--ccl-paper-dark);
+  --background-secondary-alt: var(--ccl-card);
+  --background-modifier-border: var(--ccl-rule);
+  --background-modifier-border-hover: var(--ccl-olive);
+  --background-modifier-border-focus: var(--ccl-green);
+  --background-modifier-hover: color-mix(in srgb, var(--ccl-olive) 20%, transparent);
+  --background-modifier-active-hover: color-mix(in srgb, var(--ccl-olive) 34%, transparent);
+  --background-modifier-form-field: var(--ccl-card);
+
+  --text-normal: var(--ccl-ink);
+  --text-muted: var(--ccl-ink-soft);
+  --text-faint: var(--ccl-ink-faint);
+  --text-accent: var(--ccl-link);
+  --text-accent-hover: var(--ccl-accent);
+  --text-on-accent: var(--ccl-mark-text);
+  --text-selection: color-mix(in srgb, var(--ccl-olive) 45%, transparent);
+  --text-highlight-bg: var(--ccl-mark-bg);
+
+  --interactive-accent: var(--ccl-link);
+  --interactive-accent-hover: var(--ccl-accent);
+  --interactive-normal: var(--ccl-card);
+  --interactive-hover: var(--ccl-olive-soft);
+
+  --titlebar-background: var(--ccl-paper-dark);
+  --titlebar-background-focused: var(--ccl-paper-dark);
+  --tab-container-background: var(--ccl-paper-dark);
+  --tab-background-active: var(--ccl-paper);
+  --ribbon-background: var(--ccl-paper-dark);
+  --status-bar-background: var(--ccl-paper-dark);
+  --status-bar-border-color: var(--ccl-rule);
+
+  --nav-item-background-hover: var(--ccl-olive-soft);
+  --nav-item-color-hover: var(--ccl-accent);
+  --nav-item-background-active: var(--ccl-mark-bg);
+  --nav-item-color-active: var(--ccl-mark-text);
+
+  --link-color: var(--ccl-link);
+  --link-color-hover: var(--ccl-accent);
+  --link-external-color: var(--ccl-link);
+  --link-external-color-hover: var(--ccl-accent);
+  --link-unresolved-color: var(--ccl-ink-soft);
+  --link-unresolved-decoration-color: var(--ccl-sage);
+  --link-decoration-thickness: 2px;
+  --link-weight: 500;
+
+  --h1-color: var(--ccl-ink);
+  --h2-color: var(--ccl-ink);
+  --h3-color: var(--ccl-ink);
+  --h4-color: var(--ccl-ink);
+  --h5-color: var(--ccl-ink-soft);
+  --h6-color: var(--ccl-ink-soft);
+
+  --list-marker-color: var(--ccl-green);
+  --hr-color: var(--ccl-rule);
+
+  --code-background: var(--ccl-card);
+  --code-normal: var(--ccl-ink);
+  --code-comment: var(--ccl-ink-soft);
+  --code-keyword: var(--color-pink);
+  --code-string: var(--color-green);
+  --code-function: var(--color-blue);
+  --code-value: var(--color-orange);
+  --code-property: var(--color-cyan);
+  --code-tag: var(--color-red);
+  --code-important: var(--color-orange);
+  --code-operator: var(--color-red);
+  --code-punctuation: var(--ccl-ink-soft);
+
+  --blockquote-background-color: var(--ccl-card);
+  --blockquote-border-color: var(--ccl-olive);
+  --blockquote-border-thickness: 4px;
+  --blockquote-color: var(--ccl-ink-soft);
+
+  --tag-color: var(--ccl-link);
+  --tag-color-hover: var(--ccl-accent);
+  --tag-background: var(--ccl-card);
+  --tag-background-hover: var(--ccl-olive-soft);
+  --tag-border-color: var(--ccl-rule);
+  --tag-border-color-hover: var(--ccl-olive);
+  --tag-border-width: 1px;
+
+  --table-background: var(--ccl-card);
+  --table-border-color: var(--ccl-rule);
+  --table-header-background: var(--ccl-th-bg);
+  --table-header-background-hover: var(--ccl-th-bg);
+  --table-header-color: var(--ccl-th-text);
+
+  --checkbox-color: var(--ccl-link);
+  --checkbox-color-hover: var(--ccl-accent);
+  --checkbox-border-color: var(--ccl-sage);
+  --checklist-done-color: var(--ccl-ink-faint);
+
+  --graph-line: var(--ccl-rule);
+  --graph-node: var(--ccl-sage);
+  --graph-node-unresolved: var(--ccl-ink-faint);
+  --graph-node-focused: var(--ccl-accent);
+  --graph-node-tag: var(--ccl-olive);
+  --graph-node-attachment: var(--color-orange);
+}
+
+/* ---------- Signature details ---------- */
+
+/* Thin chessboard strip under each note's header, as under the site nav */
+.workspace-leaf-content[data-type="markdown"] .view-header {
+  position: relative;
+}
+.workspace-leaf-content[data-type="markdown"] .view-header::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -6px 0;
+  height: 6px;
+  background: repeating-conic-gradient(var(--ccl-sage) 0 25%, transparent 0 50%) 0 0 / 12px 12px;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Links: green text over an olive underline */
+.markdown-rendered a,
+.cm-s-obsidian span.cm-hmd-internal-link,
+.cm-s-obsidian span.cm-link {
+  text-decoration-color: var(--ccl-olive);
+  text-underline-offset: 3px;
+}
+.markdown-rendered a:hover {
+  text-decoration-color: var(--ccl-green);
+}
+
+/* Highlight pill, as in "one move" */
+.markdown-rendered mark,
+.cm-s-obsidian span.cm-highlight {
+  background-color: var(--ccl-mark-bg);
+  color: var(--ccl-mark-text);
+}
+.markdown-rendered mark {
+  padding: 0 0.45em;
+  border-radius: 0.55em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.markdown-rendered mark a { color: inherit; }
+
+/* Inline code on soft olive */
+.markdown-rendered :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code:not(.cm-formatting) {
+  background-color: var(--ccl-olive-soft);
+  color: var(--ccl-accent);
+}
+
+/* Code blocks and quotes as cards */
+.markdown-rendered pre {
+  border: 1px solid var(--ccl-rule);
+  box-shadow: var(--ccl-shadow);
+}
+.markdown-rendered blockquote {
+  border-radius: 0 var(--radius-l) var(--radius-l) 0;
+  padding-block: 0.3em;
+  font-family: var(--ccl-serif);
+}
+
+/* Callouts and embeds */
+.callout {
+  border: 1px solid rgba(var(--callout-color), 0.25);
+}
+
+/* Images */
+.markdown-rendered img {
+  border-radius: var(--radius-l);
+}
+
+/* Tables: rounded card with a sage header row */
+.markdown-rendered table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--ccl-rule);
+  border-radius: var(--table-radius);
+  overflow: hidden;
+  background: var(--ccl-card);
+}
+.markdown-rendered th,
+.markdown-rendered td {
+  border-width: 0 1px 1px 0;
+}
+.markdown-rendered thead tr > th,
+.markdown-source-view.mod-cm6 .cm-table-widget thead th {
+  background-color: var(--table-header-background);
+}
+.markdown-rendered tr > :last-child { border-right-width: 0; }
+.markdown-rendered tbody tr:last-child > td { border-bottom-width: 0; }
+
+/* Mermaid, matching the site's diagram colors */
+.mermaid {
+  --mermaid-font: var(--font-text);
+}
+.mermaid .node rect,
+.mermaid .node circle,
+.mermaid .node polygon,
+.mermaid .actor {
+  fill: var(--ccl-olive-soft) !important;
+  stroke: var(--ccl-sage) !important;
+}
+
+/* ---------- Live Preview parity ---------- */
+
+.markdown-source-view.mod-cm6 .cm-content span.cm-inline-code:not(.cm-formatting) {
+  background-color: var(--ccl-olive-soft);
+  color: var(--ccl-accent);
+}
+.markdown-source-view.mod-cm6 .cm-content span.cm-highlight {
+  padding-block: 0.1em;
+  border-radius: 0.55em;
+}
+.markdown-source-view.mod-cm6 .cm-content span.cm-highlight:not(.cm-formatting) {
+  padding-inline: 0.3em;
+}
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-quote {
+  font-family: var(--ccl-serif);
+}

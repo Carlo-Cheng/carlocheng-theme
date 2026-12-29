@@ -1,0 +1,23 @@
+# dist/ is generated but committed on purpose, so themes install without a build.
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node
+node_modules/
+*.log
+
+# Secrets
+.env
+.env.*
+
+# Local agent settings
+.claude/settings.local.json
+CLAUDE.local.md
